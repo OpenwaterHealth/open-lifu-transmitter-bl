@@ -33,7 +33,7 @@ permissions:
   id-token: write
 
 env:
-  BUILD_IMAGE: ghcr.io/openwaterhealth/stm32-build-env:latest
+  BUILD_IMAGE: ghcr.io/openwaterhealth/stm32-build-env@sha256:ea7254a9878ae6d7a50773ccf5c835433d25abcf5ba3349bd662ae9f1d280ae5
   GCS_BUCKET: openwater-firmware-artifacts
   WIF_PROVIDER: projects/341318872140/locations/global/workloadIdentityPools/github/providers/github-oidc
   # objectCreator on the bucket only (write-once: cannot read, delete or overwrite).
